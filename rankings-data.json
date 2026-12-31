@@ -204,10 +204,11 @@
           "average": "4.04"
         },
         {
-          "rank": 5,
           "name": "Yune Ham",
           "single": "6.49",
-          "average": "17.42"
+          "average": 13.96,
+          "wcaId": "",
+          "rank": 5
         }
       ]
     },
